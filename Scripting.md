@@ -2,7 +2,7 @@ You can directly call any function with “@:hscriptVariable” macros from with
 
 ![image](https://github.com/user-attachments/assets/025387d6-0e13-40a2-98f8-c724669a9c20)
 
-Some Available Functions:
+## Some Available Functions
 
 ```haxe
 sceRandomGetRandomNumber(array : Array<cpp.UInt8>):Void;
