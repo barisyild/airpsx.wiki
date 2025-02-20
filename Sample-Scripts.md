@@ -21,3 +21,10 @@ var cpuTemp = sceKernelGetCpuTemperature();
 var socTemp = sceKernelGetSocSensorTemperature(0);
 sceKernelSendNotificationRequest('CPU temp: ${cpuTemp} °C\nSoC temp: ${socTemp} °C');
 ```
+
+### sceRandomGetRandomNumber
+```haxe
+var array = [0,0,0,0,0,0];
+sceRandomGetRandomNumber(array);
+return array;
+```
