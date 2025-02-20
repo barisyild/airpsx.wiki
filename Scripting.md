@@ -30,6 +30,6 @@ You can also use the std classes in the haxe document.
 ```haxe
 import sys.FileSystem;
 
-FileSystem.readDirectory("/system_data"); // [eap,priv,common,temp,music_core,settings,nobackup,game,playgo,httpcache,savedata,savedata_prospero]
+FileSystem.readDirectory("/system_data").join(","); // eap,priv,common,temp,music_core,settings,nobackup,game,playgo,httpcache,savedata,savedata_prospero
 ```
 - [sys.FileSystem](https://api.haxe.org/sys/FileSystem.html)
