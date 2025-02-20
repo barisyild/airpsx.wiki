@@ -21,3 +21,15 @@ sceKernelGetAppCategoryType(pid:cpp.PidT):cpp.extern.ApplicationCategoryType;
 statfs(path:String):Null<cpp.lib.sys.StatFSTypedef>;
 sysctlbyname(key:String):Null<haxe.io.Bytes>;
 ```
+
+## Std Classes
+
+You can also use the std classes in the haxe document.
+
+### Example
+```haxe
+import sys.FileSystem;
+
+FileSystem.readDirectory("/system_data"); // [eap,priv,common,temp,music_core,settings,nobackup,game,playgo,httpcache,savedata,savedata_prospero]
+```
+- [sys.FileSystem](https://api.haxe.org/sys/FileSystem.html)
