@@ -3,8 +3,9 @@ You can directly call any function with “@:hscriptVariable” macros from with
 ![image](https://github.com/user-attachments/assets/025387d6-0e13-40a2-98f8-c724669a9c20)
 
 ## Std Classes
-
-You can also use the std classes in the haxe document.
+You can use Haxe's std classes.
+- [Standard Library](https://haxe.org/manual/std.html)
+- [Haxe API](https://api.haxe.org/index.html)
 
 ### Example
 ```haxe
