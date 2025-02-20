@@ -31,6 +31,6 @@ sceKernelSendNotificationRequest('CPU temp: ${cpuTemp} °C\nSoC temp: ${socTemp}
 ```haxe
 var array = [0,0,0,0,0,0];
 sceRandomGetRandomNumber(array);
-return array;
+return array; // [252,79,72,37,82,252]
 ```
 - [sceRandomGetRandomNumber](https://github.com/barisyild/airpsx/blob/599c7a67aa163cc467cc725b4397af40f91b338d/src/cpp/lib/LibSceRandom.hx#L7)
