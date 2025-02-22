@@ -72,3 +72,13 @@ sceRandomGetRandomNumber(array);
 return array; // [252,79,72,37,82,252]
 ```
 - [sceRandomGetRandomNumber](https://github.com/barisyild/airpsx/blob/599c7a67aa163cc467cc725b4397af40f91b338d/src/cpp/lib/LibSceRandom.hx#L7)
+
+### SQLite
+```haxe
+import hx.well.facades.DBStatic;
+
+var db = DBStatic.connection("app");
+var resultSet = db.query('SELECT titleName FROM tbl_contentinfo WHERE titleId = ?', ["PPSA01325"]);
+var result = resultSet.next();
+result.titleName; // ASTRO's PLAYROOM
+```
