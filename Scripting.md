@@ -18,9 +18,15 @@ FileSystem.readDirectory("/system_data").join(","); // eap,priv,common,temp,musi
 ## Custom Functions
 
 ```haxe
-sceRandomGetRandomNumber(array:Array<cpp.UInt8>):Void;
-sceLncUtilLaunchApp(titleId:String, ?userId:Null<Int>, ?appOpt:Int, ?crashReport:Int, ?checkFlag:cpp.lib.LncAppParamFlag):Int;
-sceSystemServiceLaunchWebBrowser(url:String):Bool;
+sceRegMgrGetInt(key:cpp.lib.type.RegMgrKey):cpp.Int32;
+sceRegMgrGetInt64(key:cpp.lib.type.RegMgrKey):cpp.Int64;
+sceRegMgrGetStr(key:cpp.lib.type.RegMgrKey, size:cpp.Int32):Null<String>;
+sceRegMgrGetBinBase64(key:cpp.lib.type.RegMgrKey, size:cpp.Int32):Null<String>;
+sceRegMgrGetBin(key:cpp.lib.type.RegMgrKey, size:cpp.Int32):Null<Array<cpp.UInt8>>;
+sceRegMgrSetInt(key:cpp.lib.type.RegMgrKey, val:cpp.Int32):cpp.Int32;
+sceRegMgrSetBin(key:cpp.lib.type.RegMgrKey, val:Array<cpp.UInt8>):cpp.Int32;
+sceRegMgrSetStr(key:cpp.lib.type.RegMgrKey, val:String):cpp.Int32;
+customRegMgrGenerateNum(a:Int, b:Int, c:Int, d:Int, e:Int):cpp.lib.type.RegMgrKey;
 statvfs(path:String):Null<cpp.lib.sys.StatVFSTypedef>;
 statvfs_formatted(path:String):Null<{ used:haxe.Int64, total:haxe.Int64, free:haxe.Int64, available:haxe.Int64 }>;
 sceKernelGetCpuTemperature():Int;
@@ -31,8 +37,18 @@ sceKernelGetHwSerialNumber():String;
 sceKernelGetSocSensorTemperature(?sensor:Int):Int;
 sceKernelGetAppInfo(pid:cpp.PidT):cpp.extern.AppInfoTypedef;
 sceKernelGetAppCategoryType(pid:cpp.PidT):cpp.extern.ApplicationCategoryType;
+sceRandomGetRandomNumber(array:Array<cpp.UInt8>):Void;
+sceLncUtilLaunchApp(titleId:String, ?userId:Null<Int>, ?appOpt:Int, ?crashReport:Int, ?checkFlag:cpp.lib.LncAppParamFlag):cpp.lib.LncAppErrorType;
+sceSystemServiceLaunchWebBrowser(url:String):Bool;
+sceUserServiceGetForegroundUser():Int;
 statfs(path:String):Null<cpp.lib.sys.StatFSTypedef>;
+appInstUtilInstallByPackage(uri:String, ?contentName:String, ?iconUrl:String):Void;
+sceAppInstUtilAppUnInstall(titleId:String):cpp.Int32;
 sysctlbyname(key:String):Null<haxe.io.Bytes>;
+sceRemoteplayInitialize():Bool;
+sceRemoteplayGeneratePinCode():cpp.Int32;
+sceRemoteplayConfirmDeviceRegist():Null<{ result:cpp.Int32, pair_stat:cpp.Int32, pair_err:cpp.Int32 }>;
+sceRemoteplayNotifyPinCodeError(errorCode:cpp.Int32):cpp.Int32;
 ```
 ## Samples
 
