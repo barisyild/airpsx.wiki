@@ -103,6 +103,7 @@ result.titleName; // ASTRO's PLAYROOM
 ```
 
 # Lua
+Lua support is limited so I recommend using hscript.
 
 ## Samples
 
