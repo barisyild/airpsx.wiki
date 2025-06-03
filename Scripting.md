@@ -104,4 +104,37 @@ result.titleName; // ASTRO's PLAYROOM
 
 # Lua
 
-Coming Soon
+## Samples
+
+### Hello World
+```lua
+function main()
+	sceKernelSendNotificationRequest("Hello World")
+end
+```
+### Kernel Boot Time
+```lua
+function main()
+	local data = string.char(table.unpack(sysctlbyname("kern.boottime").getData()))
+	local sec = string.unpack("<i4", data)
+	print(sec * 1000)
+end
+```
+### Temperature Notification
+```lua
+function main()
+	local cpuTemp = sceKernelGetCpuTemperature()
+	local socTemp = sceKernelGetSocSensorTemperature(0)
+
+	local message = string.format("CPU temp: %d °C\nSoC temp: %d °C", cpuTemp, socTemp)
+	sceKernelSendNotificationRequest(message)
+end
+```
+### sceRandomGetRandomNumber
+```lua
+function main()
+	local array = {0, 0, 0, 0, 0, 0}
+	array = sceRandomGetRandomNumber(array)
+	print(array) // [100,27,134,6,220,3]
+end
+```
