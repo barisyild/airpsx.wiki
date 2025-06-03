@@ -1,20 +1,3 @@
-You can directly call any function with “@:hscriptVariable” macros from within the project.
-
-![image](https://github.com/user-attachments/assets/025387d6-0e13-40a2-98f8-c724669a9c20)
-
-## Std Classes
-You can use Haxe's std classes.
-- [Standard Library](https://haxe.org/manual/std.html)
-- [Haxe API](https://api.haxe.org/index.html)
-
-### Example
-```haxe
-import sys.FileSystem;
-
-FileSystem.readDirectory("/system_data").join(","); // eap,priv,common,temp,music_core,settings,nobackup,game,playgo,httpcache,savedata,savedata_prospero
-```
-- [sys.FileSystem](https://api.haxe.org/sys/FileSystem.html)
-
 ## Custom Functions
 
 ```haxe
@@ -50,6 +33,26 @@ sceRemoteplayGeneratePinCode():cpp.Int32;
 sceRemoteplayConfirmDeviceRegist():Null<{ result:cpp.Int32, pair_stat:cpp.Int32, pair_err:cpp.Int32 }>;
 sceRemoteplayNotifyPinCodeError(errorCode:cpp.Int32):cpp.Int32;
 ```
+
+You can directly call any function with “@:hscriptVariable” macros from within the project.
+
+![image](https://github.com/user-attachments/assets/025387d6-0e13-40a2-98f8-c724669a9c20)
+
+# RuleScript
+
+## Std Classes
+You can use Haxe's std classes.
+- [Standard Library](https://haxe.org/manual/std.html)
+- [Haxe API](https://api.haxe.org/index.html)
+
+### Example
+```haxe
+import sys.FileSystem;
+
+FileSystem.readDirectory("/system_data").join(","); // eap,priv,common,temp,music_core,settings,nobackup,game,playgo,httpcache,savedata,savedata_prospero
+```
+- [sys.FileSystem](https://api.haxe.org/sys/FileSystem.html)
+
 ## Samples
 
 ### Hello World
@@ -98,3 +101,7 @@ var resultSet = db.query('SELECT titleName FROM tbl_contentinfo WHERE titleId = 
 var result = resultSet.next();
 result.titleName; // ASTRO's PLAYROOM
 ```
+
+# Lua
+
+Coming Soon
